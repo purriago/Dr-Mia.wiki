@@ -8,6 +8,7 @@
 ### Descripcion
 
 ### Palabras clave
+Detección micro plásticos, asequibilidad, microscopia óptica, Inteligencia Artificial, Tensorflow, ESP32
 
 ### Poster
 

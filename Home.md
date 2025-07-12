@@ -1,4 +1,4 @@
-### Dr Mia
+# Detector de Micro plásticos: Dr. Mia
 
 ### Integrantes
 * Juan Jose Quinche

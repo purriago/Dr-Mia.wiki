@@ -17,3 +17,5 @@ Desarrollar un prototipo el cual sea capaz de detectar la presencia de microplá
 ### Alcance
 
 ### Cronograma
+<img width="958" height="698" alt="CRONOGRAMA" src="https://github.com/user-attachments/assets/319fda9b-b0fb-49b5-bce1-03547f8103d8" />
+

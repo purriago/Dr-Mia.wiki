@@ -15,7 +15,14 @@ Desarrollar un prototipo el cual sea capaz de detectar la presencia de microplá
 * Evaluar la amenaza que representan los microplásticos para la salud humana, con énfasis en el contexto colombiano.
 
 # Alcance
+Se enfoca al publico general, ya que su fácil accesibilidad permite que sea usado por cualquier persona para que estas puedan aliviar sus dudas o preocupaciones frente a la presencia de micro plásticos en las bebidas que consumen, facilitando la temprana detección de estas, mantener una vida sana y dar consciencia sobre la importancia medioambiental.  
 
 # Cronograma
+Se desarrollaron dos cronogramas del proyecto:
+1. Desarrollo general:
 <img width="958" height="698" alt="CRONOGRAMA" src="https://github.com/user-attachments/assets/319fda9b-b0fb-49b5-bce1-03547f8103d8" />
+2. Desarrollo especifico(Ultimo mes):
+<img width="1024" height="768" alt="Gráfico Gantt Proyecto Azul Oscuro" src="https://github.com/user-attachments/assets/52204973-4a60-4333-9a37-be098807f79f" />
+
+
 

@@ -8,6 +8,8 @@ Segundo diseño: Implementación de leds UV a la PCB para ofrecer una mayor vari
 # Diseño de PCB en KiCad
 ## Diseño esquemático del circuito(PDF y PNG)
 
+<img width="1545" height="613" alt="Esquematico" src="https://github.com/user-attachments/assets/9b71bf59-1d36-4117-a011-4678a0460f58" />
+
 [PCB Leds.pdf](https://github.com/user-attachments/files/21309163/PCB.Leds.pdf)
 
 ## Diseño de PCB layout (imagen del ruteo)

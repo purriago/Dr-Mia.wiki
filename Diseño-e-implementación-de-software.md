@@ -21,7 +21,7 @@ np.write()
 from machine import Pin
 import time
 
-led_uv = Pin(4, Pin.OUT)
+led_uv = Pin(19, Pin.OUT)
 
 while True:
     led_uv.on()

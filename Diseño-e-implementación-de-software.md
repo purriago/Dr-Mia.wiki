@@ -1,7 +1,8 @@
 # Diagrama(s) de flujo sobre las diferentes tareas que realiza el proyecto (A nivel de la solución)
 
 # Código sobre las diferentes pruebas unitarias de sensores y actuadores
-## Prueba Anillo Neopixel 
+## Prueba Anillo Neopixel
+``` 
 import machine
 import neopixel
 import time
@@ -26,9 +27,10 @@ while True:
     time.sleep(1)
     led_uv.off()
     time.sleep(1)
-
+```
 ## Prueba Servidor Web para control de Leds
 ### HTML
+```
 <!DOCTYPE html>
 <html>
 <head>
@@ -134,7 +136,9 @@ while True:
   </script>
 </body>
 </html>
+```
 ### Python
+```
 import network
 import socket
 import neopixel
@@ -212,7 +216,7 @@ while True:
     conn.send('HTTP/1.1 200 OK\r\nContent-Type: text/plain\r\n\r\n')
     conn.send(response)
     conn.close()
-
+```
 # Diagramas o código explicado sobre el cómo interactúa con otras interfaces
 
 # Otros códigos y plataformas usadas (NodeJS, Appinventor, etc).

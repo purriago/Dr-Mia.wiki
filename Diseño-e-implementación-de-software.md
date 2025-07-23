@@ -15,8 +15,9 @@ np = neopixel.NeoPixel(machine.Pin(PIN_NEOPIXEL), NUM_LEDS)
 for i in range(NUM_LEDS):
     np[i] = (255, 0, 0)  # (R, G, B) - rojo
 np.write()
-
+```
 ## Prueba Leds UV / Transistor
+```
 from machine import Pin
 import time
 

@@ -21,7 +21,15 @@ Segundo diseño: Implementación de leds UV a la PCB para ofrecer una mayor vari
 <img width="1724" height="938" alt="image" src="https://github.com/user-attachments/assets/802a3c87-7c65-462f-9a8f-6e535cb46a4f" />
 
 ## Fotografías de la PCB fabricada
+![pcb fabricada](https://github.com/user-attachments/assets/822c9527-9a0b-4980-bf2c-a91b436aa1bc)
 
 ## Imagen de la PCB con componentes soldados
+![pcb componentes ](https://github.com/user-attachments/assets/a40f6a7d-4329-4e4f-80ee-5f23e11e08de)
+
+![pcb componentes 2](https://github.com/user-attachments/assets/42f55edb-3d0d-4760-a6d7-9d19de6a17bd)
 
 ## Imagen de la PCB con los sensores, actuadores y demás componentes interconectados
+![pcb actuador 1](https://github.com/user-attachments/assets/849ba150-3432-48ec-8b56-fbbea1152a99)
+
+![pcb actuador 2](https://github.com/user-attachments/assets/f802cd2b-0b20-4b32-8389-7b4cb1c66b47)
+
